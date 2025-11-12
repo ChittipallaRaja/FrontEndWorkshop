@@ -1,0 +1,102 @@
+.navbar{
+    background-color:dodgerblue;
+}
+
+#flipkart{
+    color: white;
+    margin-right: 20px;
+}
+
+#searchProducts{
+    width: 1150px;
+    height: 30px;
+}
+
+#search{
+    color: black;
+    background-color: white;
+    border-radius: 10%;
+    height: 30px;
+    padding-top: 3px;
+}
+
+#login{
+    color: white;
+    background-color: dodgerblue;
+    border: 1px solid white;
+    height: 28px;
+    border-radius:10%;
+    margin-right: 10px;
+}
+
+#cart{
+    background-color: yellow;
+    border-radius: 10%;
+    border: 1px solid white;
+    height: 30px;
+}
+
+#form{
+    margin: auto;
+}
+
+#img{
+    height: 675px;
+}
+
+.card{
+    width: 280px;
+    text-align: center;
+    margin: 10px 10px;
+}
+
+#move{
+    margin: 20px 60px;
+    animation: moving 0.8s ease infinite alternate;
+}
+ @keyframes moving{
+        from{transform:translateY(-20px);
+        }
+        to {
+            transform:translateY(20px);
+        }
+    }   
+
+#image{
+    width: 200px;
+    margin: auto;
+    padding: 20px;
+}
+
+#cost{
+    color: green;
+}
+
+#button{
+    height: 40px;
+}
+
+.row{
+    padding-left: 40px;
+}
+
+.footer{
+    height: 30px;
+    font-size: 13px;
+    text-align: center;
+    color: white;
+    background-color: black;
+    margin-bottom: -20px;
+}
+
+.card:hover{
+    background-color:blueviolet;
+    box-shadow: 5px 5px 10px yellow;
+    transform: scale(1.1,1.1);
+}
+
+#button:hover{
+    background:radial-gradient(closest-side at 45px 20px,yellow,red);
+}
+
+
